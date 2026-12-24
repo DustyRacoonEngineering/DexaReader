@@ -1,0 +1,47 @@
+# ==============================================================================
+# DexaReader .gitignore
+# Protect personal health information (PHI) and raw DEXA scan exports!
+# ==============================================================================
+
+# Raw Hologic scan exports & archive databases
+*.p0*
+*.P0*
+*.r0*
+*.R0*
+*.p1*
+*.P1*
+*.r1*
+*.R1*
+*.mdb
+*.MDB
+*.dat
+*.DAT
+*.pro
+*.PRO
+
+# Clinical reports & exported scan bundles
+*.pdf
+*.PDF
+scan_data.js
+dexa_extracted.json
+*_extracted.json
+output/
+scans/
+exports/
+local_data/
+private/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
