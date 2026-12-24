@@ -264,13 +264,15 @@
     enterWorkspace();
   }
 
-  function loadSyntheticDemo() {
+  function loadSyntheticDemo(silent = false) {
     state.scans = window.DexaDemo.createDemoSeries();
     state.isDemoMode = true;
     state.privacyMode = false;
     updatePrivacyButton();
     sortAndSelectLatest();
-    showToast('Loaded 3-scan synthetic phantom series (2024–2026) — 100% fictional demo data.', 'info', 5000);
+    if (!silent) {
+      showToast('Loaded 3-scan synthetic phantom series (2024–2026) — 100% fictional demo data.', 'info', 5000);
+    }
   }
 
   function unloadAll() {
@@ -1511,7 +1513,8 @@
   });
 
   // Optional ?demo=1 query parameter to launch directly into the synthetic demo
-  if (new URLSearchParams(window.location.search).get('demo') === '1') {
-    loadSyntheticDemo();
+  const urlParams = new URLSearchParams(window.location.search);
+  if (urlParams.get('demo') === '1') {
+    loadSyntheticDemo(urlParams.get('quiet') === '1');
   }
 })();

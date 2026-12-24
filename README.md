@@ -1,11 +1,14 @@
 # DexaReader
 
-**An open-source, 100% client-side viewer and analyzer for raw Hologic DXA archive files (`.p0x` / `.r0x`).**
+**An open-source, 100% client-side viewer and analyzer to open raw Hologic DXA archive files (`.p04` / `.r04`, `.p0x` / `.r0x`) directly in your browser.**
 
 * **Live Web App (100% Local in Browser):** [dustyracoonengineering.github.io/DexaReader](https://dustyracoonengineering.github.io/DexaReader/)
 * **Try the 3-Scan Synthetic Demo:** [dustyracoonengineering.github.io/DexaReader/?demo=1](https://dustyracoonengineering.github.io/DexaReader/?demo=1)
 
-Drop an exported Hologic APEX Archive folder (with **one or multiple scans**) straight into your browser to inspect high-resolution body composition maps, skeletal BMD radiographs, soft-tissue & lung attenuation, hidden subcutaneous/visceral abdominal fat (VAT/SAT/TAT), radiation dose, scanner QC status, and multi-year trends—**without your medical files ever leaving your computer**.
+![DexaReader Workstation — Synthetic Phantom Demo](assets/preview-workstation.png)
+*Screenshot uses 100% mathematically generated synthetic phantom data—no real personal health data is included in this repository.*
+
+Drop an exported **Hologic Horizon / Discovery APEX Archive** folder (with **one or multiple scans**) straight into your browser to inspect high-resolution body composition maps, skeletal BMD radiographs, soft-tissue & lung attenuation, hidden subcutaneous/visceral abdominal fat (VAT/SAT/TAT), radiation dose, scanner QC status, and multi-year trends—**without your medical files ever leaving your computer**.
 
 ---
 
